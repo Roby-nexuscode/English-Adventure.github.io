@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Complete the Sentence</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    background:linear-gradient(135deg,#3a7bd5,#00d2ff);
+    min-height:100vh;
+}
+
+.panel{
+    max-width:700px;
+    margin:50px auto;
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+.frase{
+    font-size:2rem;
+    text-align:center;
+    margin:40px 0;
+}
+
+.opcion{
+    width:100%;
+    margin-bottom:10px;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="panel">
+
+    <h1 class="text-center">
+        ✏️ Complete the Sentence
+    </h1>
+
+    <div id="frase" class="frase"></div>
+
+    <div id="opciones"></div>
+
+    <div class="text-center mt-4">
+
+        ⭐ Score:
+        <span id="score">0</span>
+
+    </div>
+
+    <div class="text-center mt-3">
+
+        <a href="../index.html"
+           class="btn btn-secondary">
+
+           Volver
+
+        </a>
+
+    </div>
+
+</div>
+
+<script src="../js/completa.js"></script>
+
+</body>
+</html>

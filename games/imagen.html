@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Guess the Image</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    background:linear-gradient(135deg,#3a7bd5,#00d2ff);
+    min-height:100vh;
+}
+
+.panel{
+
+    max-width:800px;
+
+    margin:40px auto;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+.imagen{
+
+    width:100%;
+
+    max-height:300px;
+
+    object-fit:contain;
+
+    margin-bottom:25px;
+}
+
+.opcion{
+
+    width:100%;
+
+    margin-bottom:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="panel">
+
+    <h1 class="text-center">
+        🖼️ Guess the Image
+    </h1>
+
+    <img
+        id="imagen"
+        class="imagen"
+        src="">
+
+    <div id="opciones"></div>
+
+    <div class="text-center mt-4">
+
+        ⭐ Score:
+        <span id="score">0</span>
+
+    </div>
+
+    <div class="text-center mt-3">
+
+        <a href="../index.html"
+           class="btn btn-secondary">
+
+           Volver
+
+        </a>
+
+    </div>
+
+</div>
+
+<script src="../js/imagen.js"></script>
+
+</body>
+</html>

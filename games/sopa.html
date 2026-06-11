@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Sopa de Letras</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    background: linear-gradient(135deg,#3a7bd5,#00d2ff);
+    min-height:100vh;
+}
+
+.panel{
+    max-width:900px;
+    margin:30px auto;
+    background:white;
+    border-radius:20px;
+    padding:25px;
+}
+
+#tablero{
+    display:grid;
+    grid-template-columns:repeat(10,50px);
+    gap:5px;
+    justify-content:center;
+}
+
+.celda{
+    width:50px;
+    height:50px;
+    border:1px solid #ccc;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:1.2rem;
+    font-weight:bold;
+    cursor:pointer;
+    user-select:none;
+}
+
+.seleccionada{
+    background:#ffc107;
+}
+
+.encontrada{
+    background:#28a745;
+    color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="panel">
+
+    <h1 class="text-center mb-4">
+        🔍 Word Search
+    </h1>
+
+    <div id="tablero"></div>
+
+    <hr>
+
+    <h4>Words to Find:</h4>
+
+    <ul id="listaPalabras"></ul>
+
+    <div class="text-center mt-4">
+        <a href="../index.html"
+           class="btn btn-secondary">
+           Volver
+        </a>
+    </div>
+
+</div>
+
+<script src="../js/sopa.js"></script>
+
+</body>
+</html>

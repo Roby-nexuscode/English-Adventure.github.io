@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hangman</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    background: linear-gradient(135deg,#3a7bd5,#00d2ff);
+    min-height:100vh;
+}
+
+.contenedor{
+    max-width:900px;
+    margin:auto;
+    padding:30px;
+}
+
+.panel{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+#palabra{
+    font-size:2rem;
+    letter-spacing:10px;
+    text-align:center;
+    margin:30px 0;
+    font-weight:bold;
+}
+
+#teclado{
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+    gap:10px;
+}
+
+.letra{
+    font-weight:bold;
+}
+
+#dibujo{
+    font-family:monospace;
+    font-size:1.4rem;
+    text-align:center;
+    white-space:pre;
+}
+
+.categoria{
+    font-size:1.2rem;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <div class="panel">
+
+        <h1 class="text-center">
+            🎯 Hangman
+        </h1>
+
+        <div class="categoria">
+            Category:
+            <strong id="categoria"></strong>
+        </div>
+
+        <div id="dibujo"></div>
+
+        <div id="palabra"></div>
+
+        <div class="text-center mb-3">
+            Intentos restantes:
+            <span id="intentos"></span>
+        </div>
+
+        <div id="teclado"></div>
+
+        <div class="text-center mt-4">
+
+            <a href="../index.html"
+               class="btn btn-secondary">
+
+               Volver al inicio
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="../js/ahorcado.js"></script>
+
+</body>
+</html>
